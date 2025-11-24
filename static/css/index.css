@@ -1,0 +1,94 @@
+/* index.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f0f4f8, #c8d9e6); /* 부드러운 배경 그라데이션 */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    max-width: 450px;
+    width: 90%;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* 깊이감 있는 그림자 */
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+h1 {
+    font-size: 32px;
+    color: #007bff; /* 메인 강조 색상 */
+    margin-bottom: 5px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+p.subtitle {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.link-group {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.link-group a {
+    display: block;
+    padding: 18px 25px;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+/* 회원가입 버튼 스타일 */
+.link-group a:nth-child(1) {
+    background-color: #28a745; /* 녹색 */
+    color: white;
+    box-shadow: 0 4px 10px rgba(40, 167, 69, 0.3);
+}
+
+.link-group a:nth-child(1):hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+}
+
+/* 로그인 버튼 스타일 */
+.link-group a:nth-child(2) {
+    background-color: #007bff; /* 파란색 */
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+.link-group a:nth-child(2):hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* 방명록 보기 버튼 스타일 */
+.link-group a:nth-child(3) {
+    background-color: #6c757d; /* 회색 */
+    color: white;
+    box-shadow: 0 4px 10px rgba(108, 117, 125, 0.3);
+}
+
+.link-group a:nth-child(3):hover {
+    background-color: #5a6268;
+    transform: translateY(-2px);
+}

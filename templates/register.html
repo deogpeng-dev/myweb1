@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <title>회원가입</title>
+    <link rel="stylesheet" href="/static/css/form.css" />
+    <script src="/static/js/register.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>📝 회원가입</h1>
+        <form id="registerForm">
+            <input type="text" id="username" placeholder="아이디 (4자 이상)" required />
+            <input type="password" id="password" placeholder="비밀번호 (6자 이상)" required />
+            <button type="submit">가입하기</button>
+        </form>
+        <div class="link-footer">
+            <a href="/">메인으로</a>
+            <a href="/login">이미 계정이 있다면? 로그인</a>
+        </div>
+    </div>
+</body>
+</html>

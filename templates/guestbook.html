@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <title>방명록</title>
+    <link rel="stylesheet" href="/static/css/guestbook.css" />
+    <script src="/static/js/guestbook.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>📖 모두의 방명록</h1>
+        
+        <div class="write-section">
+            <h2>새 글 작성하기</h2>
+            <form id="guestbookForm">
+                <input type="text" id="author" placeholder="작성자 이름" required />
+                <textarea id="content" placeholder="이곳에 내용을 작성해 주세요." required></textarea>
+                <button type="submit">방명록에 글 남기기</button>
+            </form>
+        </div>
+
+        <div id="guestList">
+            </div>
+
+        <div class="footer-link-group">
+            <a href="/">메인 화면으로 돌아가기</a>
+        </div>
+    </div>
+</body>
+</html>

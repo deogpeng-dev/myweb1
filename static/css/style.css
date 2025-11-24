@@ -1,0 +1,126 @@
+/* 전체 레이아웃 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9; /* 배경색 변경: 밝은 회색 */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* 상단 정렬 */
+    min-height: 100vh;
+}
+
+/* 중앙 컨테이너 */
+.container {
+    max-width: 500px;
+    width: 100%;
+    margin: 40px auto; /* 마진 줄임 */
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* 그림자 부드럽게 */
+}
+
+/* 제목 */
+h1 {
+    text-align: center;
+    color: #34495e; /* 진한 회색 */
+    margin-bottom: 30px;
+    font-size: 26px;
+    border-bottom: 2px solid #e0e6ed; /* 하단 구분선 추가 */
+    padding-bottom: 15px;
+}
+
+/* 입력 필드 & 텍스트 영역 */
+input[type="text"], 
+input[type="password"], 
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box; /* 패딩이 너비에 포함되도록 설정 */
+}
+
+input[type="text"]:focus, 
+input[type="password"]:focus, 
+textarea:focus {
+    border-color: #3498db; /* 포커스 시 밝은 파란색 */
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* 버튼 */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db; /* 버튼 색상 변경: 밝은 파란색 */
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #2980b9;
+    transform: translateY(-1px);
+}
+
+/* 링크 (메인, 로그인 등) */
+a {
+    display: inline-block;
+    text-align: center;
+    margin: 10px 10px 0 0;
+    padding: 8px 15px;
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 500;
+    border: 1px solid #3498db;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+a:hover {
+    background-color: #3498db;
+    color: #ffffff;
+}
+
+/* 방명록 목록 스타일 */
+#guestList {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e6ed;
+}
+
+.guest-card {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.guest-card .author {
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 5px;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 5px;
+}
+
+.guest-card .content {
+    color: #555;
+    line-height: 1.5;
+    white-space: pre-wrap; /* 줄바꿈 유지 */
+}
